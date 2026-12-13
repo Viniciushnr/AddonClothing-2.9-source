@@ -1,0 +1,11 @@
+Addon Clothing 2.9
+
+An isolated copy of GTA San Andreas 1.0 US started with the Addon Clothing
+plug-in in modloader/.data/plugins/gta3. The mod registered a clothing
+pack from its own input folder, Mod Loader mounted its DFF and TXD via
+hard links, and it loaded the FXT from CLEO/cleo_text inside the mod folder.
+
+The upgrade test loaded clothing packs and cache files from the previous
+release. Automated tests covered all seven categories, all six stores and
+a 320-variant catalog. In-game validation covered startup and Mod Loader
+file installation.

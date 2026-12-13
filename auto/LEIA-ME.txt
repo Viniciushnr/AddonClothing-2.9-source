@@ -1,0 +1,119 @@
+Addon Clothing 2.9 para GTA San Andreas clássico 1.0 US
+
+INSTALAÇÃO
+
+Com o jogo fechado, mescle a pasta modloader deste ZIP com a pasta modloader
+do seu GTA. Inclua a subpasta .data para instalar o plugin. O Mod Loader
+0.3.10 lê o arquivo de texto da interface na pasta Addon Clothing/CLEO/cleo_text.
+Para atualizar da 2.8, aceite a substituição de addonclothing.dll no Mod Loader.
+
+ADICIONAR UMA ROUPA
+
+1. Em modloader/Addon Clothing/Roupas, escolha a loja e depois a categoria.
+2. Coloque nela um ZIP com um DFF e um ou mais TXDs. Uma subpasta com os
+   arquivos soltos também funciona.
+3. Abra o GTA, vá à loja escolhida, entre na categoria e pressione PgDn.
+
+Lojas disponíveis
+
+    Binco
+    ProLaps
+    Sub Urban
+    Zip
+    Victim
+    Didier Sachs
+
+Categorias disponíveis em cada loja
+
+    Torso       Camisetas, camisas e jaquetas
+    Calcas      Calças e bermudas
+    Sapatos     Tênis, botas e outros calçados
+    Correntes   Correntes e colares
+    Relogios    Relógios e acessórios do pulso
+    Oculos      Óculos e acessórios do rosto
+    Chapeus     Bonés, chapéus e acessórios da cabeça
+
+Peças antigas em Roupas/Torso ou em outras categorias diretamente dentro
+de Roupas são vendidas na Binco. Pacotes soltos em Roupas ou dentro de
+uma pasta de loja são tratados como Torso.
+
+Mover o pacote entre lojas mantém o ID e a compra. Uma cópia idêntica em
+duas lojas acrescenta a mesma peça aos dois catálogos. O acesso a cada
+loja segue o progresso normal do jogo.
+O mod também lê a pasta Clothes e as pastas antigas AddonClothing/Roupas
+e AddonClothing/Clothes, que ficam ao lado de gta_sa.exe.
+
+Use um ZIP ou uma subpasta por modelo. Os nomes do DFF e dos TXDs podem ser
+diferentes. Cada TXD vira uma opção de $20 na loja e usa o mesmo DFF.
+O nome do ZIP ou da subpasta aparece na loja, com o nome do TXD nas peças
+com variações. Cada TXD ocupa uma vaga, além da vaga do DFF compartilhado.
+Para retirar todas as variações, tire o ZIP ou a subpasta de
+modloader/Addon Clothing/Roupas e reinicie o jogo.
+
+Exemplo
+
+    modloader/Addon Clothing/
+        Roupas/
+            Binco/
+                Torso/
+                    Camisa Preta.zip
+            ProLaps/
+                Sapatos/
+                    Tenis/
+                        tenis.dff
+                        Azul.txd
+                        Preta.txd
+            Didier Sachs/
+                Oculos/
+                    Oculos Redondos.zip
+
+COMPATIBILIDADE
+
+O DFF precisa ser de uma roupa do CJ e incluir as três variações corporais.
+Use um TXD de PC D3D9 com uma textura de 32 bits sem compressão. O mod preserva
+os bytes, a resolução e os nomes internos dos DFFs e TXDs. Os arquivos são
+montados com nomes próprios no Mod Loader.
+
+O catálogo aceita TXDs de resoluções diferentes das texturas-base do CJ.
+Quando o GTA combina as duas texturas, o mod lê o TXD como veio e aplica
+os pixels à textura que o jogo gera em memória.
+
+O instalador gráfico e o manifesto são dispensáveis. Os recursos preparados
+ficam em modloader/Addon Clothing/Automatico. Ao atualizar, a pasta de cache
+anterior Addon Clothing - Automatico é reaproveitada se pertencer ao mod.
+O diretório do player.img
+e as tabelas das lojas crescem em memória conforme as roupas encontradas.
+Use PgDn e PgUp para navegar pelas páginas de 12 peças em cada categoria.
+Consulte modloader/Addon Clothing/AddonClothing.log quando uma roupa for ignorada.
+
+A leitura ZIP usa zlib. O aviso de licença acompanha este pacote.
+
+SAVES
+
+Ao salvar um slot clássico com compras, o mod grava um arquivo auxiliar ao
+lado do save, por exemplo GTASAsf1.b.addon-clothing.txt. Ele guarda as compras
+e as peças equipadas daquele slot. Para transferir o progresso para outra
+instalação, copie o .b, o arquivo auxiliar e os pacotes das roupas.
+
+Se você tirar um pacote, o save carrega com roupas originais nos slots
+afetados. Com o mod instalado, as compras são preservadas mesmo ao salvar
+sem o pacote. Recolocar os mesmos DFFs e TXDs na mesma categoria recupera
+as compras. Mudar o idioma ou renomear o ZIP não altera o ID.
+
+Os arquivos auxiliares das versões anteriores em AddonClothing/saves
+continuam legíveis. Um novo salvamento registra os dados ao lado do .b.
+Os snapshots de sessão do SA:COOP ficam separados dos saves clássicos.
+
+DESEMPENHO
+
+As roupas são preparadas ao iniciar. Para arquivos soltos em NTFS, o mod
+cria links físicos no cache Automatico. As duas pastas mostram
+nomes que apontam para os mesmos dados no disco. Ao atualizar, os links
+substituem as cópias antigas correspondentes. Coloque ou edite suas roupas
+em modloader/Addon Clothing/Roupas com o jogo fechado.
+
+Arquivos dentro de ZIP precisam ser extraídos para o cache. O mod também
+usa uma cópia quando o sistema de arquivos impede a criação do link físico.
+As extrações e cópias válidas são reaproveitadas ao iniciar.
+O cadastro lê o diretório do player.img para calcular o espaço necessário.
+Durante o jogo, o Mod Loader fornece os recursos para o streaming original.
